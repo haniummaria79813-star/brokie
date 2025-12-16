@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BROKIE – One Trade Away</title>
+  <meta name="description" content="BROKIE memecoin – one trade away from riches. Wojak-tier crypto meme." />
+
+  <!-- FREE Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --card: #151515;
+      --text: #eaeaea;
+      --muted: #9a9a9a;
+      --red: #ff3b3b;
+      --green: #2bff88;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #151515, #000);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo {
+      font-family: 'Press Start 2P', monospace;
+      font-size: 18px;
+      color: var(--green);
+    }
+
+    nav a {
+      margin-left: 20px;
+      font-weight: 600;
+      opacity: 0.8;
+    }
+
+    nav a:hover { opacity: 1; }
+
+    .hero {
+      min-height: 90vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #151515, #0d0d0d);
+      border: 1px solid #222;
+      border-radius: 20px;
+      padding: 50px 40px;
+      max-width: 900px;
+      box-shadow: 0 0 80px rgba(0,0,0,0.7);
+    }
+
+    .hero h1 {
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(28px, 5vw, 52px);
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .hero h1 span { color: var(--green); }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 26px;
+      border-radius: 12px;
+      font-weight: 800;
+      border: 1px solid #222;
+      background: #0f0f0f;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, var(--green), #0fbf60);
+      color: #000;
+      border: none;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #222;
+      border-radius: 16px;
+      padding: 30px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .card p { color: var(--muted); }
+
+    .tokenomics {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .red { color: var(--red); }
+    .green { color: var(--green); }
+
+    footer {
+      border-top: 1px solid #222;
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">$BROKIE</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#community">Community</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-card">
+    <h1>STILL <span>BROKIE</span><br/>ONE TRADE AWAY</h1>
+    <p>The most relatable memecoin in crypto. No roadmap. No promises. Just pure cope.</p>
+
+    <div class="buttons">
+      <a class="btn primary" href="#">Buy $BROKIE</a>
+      <a class="btn" href="#">Chart</a>
+      <a class="btn" href="#">Join X</a>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="grid">
+    <div class="card">
+      <h3>?? The Story</h3>
+      <p>$BROKIE represents every trader who said “just one more trade” and meant it.</p>
+    </div>
+    <div class="card">
+      <h3>?? Philosophy</h3>
+      <p>Financial pain builds character. Character builds memes. Memes build communities.</p>
+    </div>
+    <div class="card">
+      <h3>?? Utility</h3>
+      <p>Absolutely none. And we are proud of it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tokenomics">
+  <div class="card tokenomics">
+    <h3>?? Tokenomics</h3>
+    <p>Total Supply: <span class="green">1,000,000,000</span></p>
+    <p>Liquidity: <span class="green">Burned</span></p>
+    <p>Tax: <span class="green">0%</span></p>
+    <p>Team Allocation: <span class="red">0%</span></p>
+    <p>Risk Level: <span class="red">Emotionally High</span></p>
+  </div>
+</section>
+
+<section id="community">
+  <div class="grid">
+    <div class="card">
+      <h3>?? Twitter / X</h3>
+      <p>Daily pain. Daily memes. Occasional green candle.</p>
+    </div>
+    <div class="card">
+      <h3>?? Telegram</h3>
+      <p>Cope together. Lose together. Win someday.</p>
+    </div>
+    <div class="card">
+      <h3>?? Motto</h3>
+      <p>We were never early. But maybe this time.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 $BROKIE — Financial advice not found.</p>
+</footer>
+
+</body>
+</html>
